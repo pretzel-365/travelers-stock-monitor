@@ -440,7 +440,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-rollerball-pen-solid-brass"
   },
   "FOUNTAIN PEN": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-fountain-pen-solid-brass"
   },
   "PENCIL": {
@@ -548,7 +548,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-cartridge-brass-fountain-pen-black"
   },
   "PENCIL Refill": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/trc-refill-brass-pencil"
   },
   "BALLPOINT PEN Refill": {
