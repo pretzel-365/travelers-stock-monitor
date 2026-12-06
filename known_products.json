@@ -396,7 +396,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/renapur-leather-balsam-50ml"
   },
   "Leather Balsam (125 mL)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/renapur-leather-balsam-retail-125ml"
   },
   "Brass Pen Replacement Cap": {
@@ -532,7 +532,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/brass-template-bookmark-number"
   },
   "Ruler": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/brass-ruler"
   },
   "Pencase": {
