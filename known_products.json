@@ -444,7 +444,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-fountain-pen-solid-brass"
   },
   "PENCIL": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-pencil-solid-brass"
   },
   "BALLPOINT PEN": {
@@ -536,7 +536,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/brass-ruler"
   },
   "Pencase": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-pen-case-solid-brass"
   },
   "FOUNTAIN / ROLLERBALL PEN Ink Cartridges (Blue Black)": {
