@@ -28,7 +28,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/tf-leather-zipper-case-pp-size-blue"
   },
   "Leather Zipper Case Blue (Regular Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/tf-leather-zipper-case-blue"
   },
   "Leather Zipper Case Brown (Passport Size)": {
@@ -160,11 +160,11 @@
     "url": "https://shop.travelerscompanyusa.com/products/tf-to-fro-compact-bag-xs-olive"
   },
   "20th Anniversary Card Size Set Black": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-card-size-20th-anniversary-set-black"
   },
   "20th Anniversary Card Size Set Brown": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-card-size-20th-anniversary-set-brown"
   },
   "Accordion Fold Paper TRAVEL & SKETCH": {
