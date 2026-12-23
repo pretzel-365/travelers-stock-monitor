@@ -72,7 +72,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/tf-canvas-pouch-m-beige"
   },
   "ROAD TRIP Brown (Regular Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-brown-road-trip"
   },
   "Olive (Passport Size)": {
@@ -688,7 +688,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-kraft-paper-notebook"
   },
   "013 Lightweight Paper Notebook": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-light-paper-notebook"
   },
   "012 Sketch Paper Notebook": {
