@@ -132,7 +132,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/tf-travelers-notebook-passport-size-cotton-zipper-case-coffee"
   },
   "Cotton Zipper Case Coffee (Regular Size)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/tf-travelers-notebook-cotton-zipper-case-coffee"
   },
   "TO&FRO Organizer Blue Gray (Regular Size)": {
@@ -231,10 +231,6 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/tf-original-stainless-steel-bottle-black"
   },
-  "hibi 10MINUTES AROMA - Tea Tree": {
-    "available": true,
-    "url": "https://shop.travelerscompanyusa.com/products/hibi-10-minutes-aroma-trc-tea-tree"
-  },
   "hibi 10MINUTES AROMA - Geranium": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/hibi-10-minutes-aroma-trc-geranium"
@@ -252,11 +248,11 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-penholder-m-olive"
   },
   "010 Repair Kit (Spare Colors)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-010-repair-kit-spare-colors"
   },
   "009 Repair Kit (Standard Colors)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-009-repair-kit-standard-colors"
   },
   "018 Accordion Fold Paper (Passport Size)": {
@@ -272,7 +268,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/017-sticker-release-paper-passport-size"
   },
   "031 Sticker Release Paper": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/031-sticker-release-paper"
   },
   "TRAVELER'S notebook Refill Let\u2019s Go on a Road Trip (Passport Size)": {
@@ -440,7 +436,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-rollerball-pen-solid-brass"
   },
   "FOUNTAIN PEN": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-fountain-pen-solid-brass"
   },
   "PENCIL": {
@@ -464,7 +460,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/kraft-envelope-m-horizontal-string-brown"
   },
   "with String (M) Orange": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/kraft-envelope-m-horizontal-orange-string"
   },
   "(B6) Window Envelope": {
@@ -536,11 +532,11 @@
     "url": "https://shop.travelerscompanyusa.com/products/brass-ruler"
   },
   "Pencase": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-pen-case-solid-brass"
   },
   "FOUNTAIN / ROLLERBALL PEN Ink Cartridges (Blue Black)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-cartridge-brass-fountain-pen-blue-black"
   },
   "FOUNTAIN / ROLLERBALL PEN Ink Cartridges (Black)": {
@@ -548,7 +544,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-cartridge-brass-fountain-pen-black"
   },
   "PENCIL Refill": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-refill-brass-pencil"
   },
   "BALLPOINT PEN Refill": {
@@ -596,7 +592,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-md-paper-cream"
   },
   "027 Watercolor Paper": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-water-color-paper"
   },
   "026 Dot Grid": {
@@ -692,7 +688,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-light-paper-notebook"
   },
   "012 Sketch Paper Notebook": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-sketch-notebook"
   },
   "011 Refill Binder": {
@@ -700,7 +696,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-binder-for-refills"
   },
   "005 Free Diary": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-free-diary-daily"
   },
   "003 Blank Notebook": {
