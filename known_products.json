@@ -84,7 +84,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/2027-monthly-regular-size"
   },
   "2027 Weekly + Memo (Regular Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/2027-weekly-memo-regular-size"
   },
   "Customized Sticker Set for Diary 2027": {
@@ -167,7 +167,7 @@
     "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-card-size-20th-anniversary-set-brown"
   },
-  "Accordion Fold Paper TRAVEL & SKETCH": {
+  "Accordion Fold Notebook TRAVEL & SKETCH": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-usa-limited-accordion-fold-paper-travel-sketch"
   },
@@ -176,7 +176,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-twelves-record-crate-passport-size"
   },
   "TRAVELER'S notebook Refill TWELVES RECORD Sticker (Passport Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-twelves-record-sticker-passport-size"
   },
   "Brass Clip ROAD TRIP": {
@@ -211,7 +211,7 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-card-file"
   },
-  "004 Pocket Sticker": {
+  "004 Pocket Stickers": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-pocket-stickers"
   },
@@ -255,11 +255,11 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-009-repair-kit-standard-colors"
   },
-  "018 Accordion Fold Paper (Passport Size)": {
+  "018 Accordion Fold Notebook (Passport Size)": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/018-accordion-fold-paper-passport-size"
   },
-  "032 Accordion Fold Paper": {
+  "032 Accordion Fold Notebook": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/032-accordion-fold-paper"
   },
@@ -579,23 +579,23 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-refill-binder"
   },
-  "015 Watercolor Paper (Passport Size)": {
+  "015 Watercolor Paper Notebook (Passport Size)": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-water-color-paper"
   },
-  "014 Dot Grid (Passport Size)": {
+  "014 Dot Grid Notebook (Passport Size)": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-dot-grid"
   },
-  "013 MD Paper Cream (Passport Size)": {
+  "013 MD Paper Cream Notebook (Passport Size)": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-md-paper-cream"
   },
-  "027 Watercolor Paper": {
+  "027 Watercolor Paper Notebook": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-water-color-paper"
   },
-  "026 Dot Grid": {
+  "026 Dot Grid Notebook": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-dot-grid"
   },
@@ -603,11 +603,11 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-md-paper-cream"
   },
-  "011 Connecting Rubber Band (Passport Size)": {
+  "011 Connecting Bands (Passport Size)": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-connecting-rubber-band"
   },
-  "010 Kraft Paper Folder (Passport Size)": {
+  "010 Kraft Folder (Passport Size)": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-passport-size-kraft-paper-folder"
   },
@@ -659,11 +659,11 @@
     "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-passport-size-black"
   },
-  "021 Connecting Rubber Band": {
+  "021 Connecting Bands": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-connecting-rubber-band"
   },
-  "020 Kraft Paper Folder": {
+  "020 Kraft Folder": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-kraft-paper-folder"
   },
