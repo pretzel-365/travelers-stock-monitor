@@ -1,4 +1,12 @@
 {
+  "Sacoche Red": {
+    "available": false,
+    "url": "https://shop.travelerscompanyusa.com/products/tf-sacoche-red"
+  },
+  "hibi 10MINUTES AROMA - Tea Tree": {
+    "available": true,
+    "url": "https://shop.travelerscompanyusa.com/products/hibi-10-minutes-aroma-trc-tea-tree"
+  },
   "Leather Zipper Case Brown (Regular Size)": {
     "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/tf-leather-zipper-case-brown"
@@ -18,10 +26,6 @@
   "Leather Zipper Case Black (Regular Size)": {
     "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/tf-leather-zipper-case-black"
-  },
-  "Sacoche Red": {
-    "available": false,
-    "url": "https://shop.travelerscompanyusa.com/products/tf-sacoche-red"
   },
   "Leather Zipper Case Blue (Passport Size)": {
     "available": false,
@@ -92,7 +96,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/customized-sticker-set-for-diary-2027"
   },
   "2027 Weekly (Passport Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/2026-weekly-passport-size"
   },
   "2027 Monthly (Passport Size)": {
