@@ -440,7 +440,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-fountain-pen-solid-brass"
   },
   "PENCIL": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-brass-pencil-solid-brass"
   },
   "BALLPOINT PEN": {
@@ -488,7 +488,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/trc-spiral-ring-notebook-a5-slim-md-white"
   },
   "(A6 Slim) Paper Pocket": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/trc-spiral-ring-notebook-a6-slim-dw-paper-pocket"
   },
   "(A6 Slim) Blank MD Paper White": {
@@ -507,7 +507,7 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/trc-spiral-ring-notebook-a5-slim-watercolor-paper"
   },
-  "Label Plate": {
+  "Label Plates": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/brass-label-plate"
   },
@@ -519,11 +519,11 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/brass-clips-number"
   },
-  "Template Bookmark ALPHABET": {
+  "Template Bookmark - Alphabet": {
     "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/brass-template-bookmark-alphabet"
   },
-  "Template Bookmark NUMBER": {
+  "Template Bookmark - Numbers": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/brass-template-bookmark-number"
   },
@@ -599,7 +599,7 @@
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-dot-grid"
   },
-  "025 MD Paper Cream": {
+  "025 MD Paper Cream Notebook": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-md-paper-cream"
   },
