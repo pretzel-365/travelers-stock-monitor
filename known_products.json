@@ -1,8 +1,4 @@
 {
-  "Sacoche Red": {
-    "available": false,
-    "url": "https://shop.travelerscompanyusa.com/products/tf-sacoche-red"
-  },
   "hibi 10MINUTES AROMA - Tea Tree": {
     "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/hibi-10-minutes-aroma-trc-tea-tree"
@@ -180,7 +176,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-twelves-record-crate-passport-size"
   },
   "TRAVELER'S notebook Refill TWELVES RECORD Sticker (Passport Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-refill-twelves-record-sticker-passport-size"
   },
   "Brass Clip ROAD TRIP": {
@@ -456,7 +452,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/kraft-envelope-s-vertical-string-brown"
   },
   "with String (S) Orange": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/kraft-envelope-s-vertical-string-orange"
   },
   "with String (M) Brown": {
