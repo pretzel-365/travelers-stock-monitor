@@ -80,7 +80,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/travelers-notebook-passport-size-olive"
   },
   "2027 Monthly (Regular Size)": {
-    "available": true,
+    "available": false,
     "url": "https://shop.travelerscompanyusa.com/products/2027-monthly-regular-size"
   },
   "2027 Weekly + Memo (Regular Size)": {
@@ -136,11 +136,11 @@
     "url": "https://shop.travelerscompanyusa.com/products/tf-travelers-notebook-cotton-zipper-case-coffee"
   },
   "TO&FRO Organizer Blue Gray (Regular Size)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/tf-to-fro-organizer-blue-gray-regular-size"
   },
   "TO&FRO Organizer Olive (Regular Size)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/tf-to-fro-organizer-olive-regular-size"
   },
   "TO&FRO Organizer Blue Gray (Passport Size)": {
@@ -148,7 +148,7 @@
     "url": "https://shop.travelerscompanyusa.com/products/tf-to-fro-organizer-blue-gray-passport-size"
   },
   "TO&FRO Organizer Olive (Passport Size)": {
-    "available": false,
+    "available": true,
     "url": "https://shop.travelerscompanyusa.com/products/tf-to-fro-organizer-olive-passport-size"
   },
   "TO&FRO Compact Bag XS Blue Gray": {
